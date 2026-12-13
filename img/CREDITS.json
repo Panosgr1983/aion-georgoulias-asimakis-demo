@@ -1,0 +1,79 @@
+[
+ {
+  "slot": "hero-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-DgKHVNNB2b0.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in black jacket with his hand on his mouth"
+ },
+ {
+  "slot": "people-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-cqtR8ik36ns.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in white dress shirt wearing blue lanyard"
+ },
+ {
+  "slot": "people-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-QdMjS_yNjkM.jpg",
+  "credit": "Photo by Kamal Hoseinianzade on Unsplash",
+  "alt": "a person sitting in a chair"
+ },
+ {
+  "slot": "svc-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-96Eiu2AdZG0.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor takes elderly patient's blood pressure"
+ },
+ {
+  "slot": "hero-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-dcBO4nt4MRE.jpg",
+  "credit": "Photo by Nappy on Unsplash",
+  "alt": "a doctor checking a patient's blood pressure"
+ },
+ {
+  "slot": "hero-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-BUNNEclz-yQ.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor talks with an elderly patient on a couch"
+ },
+ {
+  "slot": "bio",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-_zbqco3m7dA.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "A female doctor wearing a stethoscope sits at her desk"
+ },
+ {
+  "slot": "svc-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-IESB4iFVuzA.jpg",
+  "credit": "Photo by Resume Genius on Unsplash",
+  "alt": "a woman shaking hands with another woman sitting at a table"
+ },
+ {
+  "slot": "svc-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-0BxCCsjyUxU.jpg",
+  "credit": "Photo by CDC on Unsplash",
+  "alt": "a doctor examines a baby's chest with a stethoscope"
+ },
+ {
+  "slot": "people-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-9aBsCd9Fvgc.jpg",
+  "credit": "Photo by Nappy on Unsplash",
+  "alt": "a man holding his face"
+ },
+ {
+  "slot": "gallery-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-BC6ulTK2fBU.jpg",
+  "credit": "Photo by Fotos on Unsplash",
+  "alt": "a doctor with a stethoscope around her neck"
+ }
+]
